@@ -19,7 +19,8 @@
     },
     {
       "name": "RoofLift",
-      "ioValue": 0
+      "ioValue": 0,
+      "currentEquation": "0"
     }
   ],
   "topLevel": true,
@@ -167,7 +168,7 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.0364,
+              "x": 0.0227,
               "y": 0.1333,
               "uniqueID": "id-144",
               "name": "Photo 1 Kitchen Ladder Dining",
@@ -324,13 +325,29 @@
                 {
                   "name": "Shape12",
                   "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape13",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape14",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape15",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape16",
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
             },
             {
               "atomType": "Molecule",
-              "x": 0.0636,
-              "y": 0.3667,
+              "x": 0.0773,
+              "y": 0.4111,
               "uniqueID": "id-150",
               "name": "Photo 2 Loft Fridge Ladder",
               "topLevel": false,
@@ -431,8 +448,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.0364,
-              "y": 0.6,
+              "x": 0.05,
+              "y": 0.6889,
               "uniqueID": "id-156",
               "name": "Photo 3 Entry and Living Corner",
               "topLevel": false,
@@ -533,8 +550,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.0636,
-              "y": 0.8333,
+              "x": 0.05,
+              "y": 0.8556,
               "uniqueID": "id-162",
               "name": "Photo 4 Ceiling Fan and Gable",
               "topLevel": false,
@@ -635,8 +652,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.0636,
-              "y": 0.2111,
+              "x": 0.0773,
+              "y": 0.2444,
               "uniqueID": "id-168",
               "name": "Photo 5 Entry Nook and Stovepipe",
               "topLevel": false,
@@ -737,8 +754,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.0364,
-              "y": 0.4444,
+              "x": 0.05,
+              "y": 0.5222,
               "uniqueID": "id-174",
               "name": "Photo 6 Bedroom Doorway",
               "topLevel": false,
@@ -839,8 +856,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.0636,
-              "y": 0.6778,
+              "x": 0.0773,
+              "y": 0.7444,
               "uniqueID": "id-180",
               "name": "Photo 7 Bathroom Toilet",
               "topLevel": false,
@@ -941,7 +958,7 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.0364,
+              "x": 0.0773,
               "y": 0.9111,
               "uniqueID": "id-186",
               "name": "Photo 8 Bathroom Tub",
@@ -1043,8 +1060,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.0364,
-              "y": 0.2889,
+              "x": 0.0227,
+              "y": 0.3,
               "uniqueID": "id-192",
               "name": "Photo 9 Loft and Ladder from Dining",
               "topLevel": false,
@@ -1145,8 +1162,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.0636,
-              "y": 0.5222,
+              "x": 0.0773,
+              "y": 0.5778,
               "uniqueID": "id-198",
               "name": "Photo 10 Loft Bed Window Bay End",
               "topLevel": false,
@@ -1247,8 +1264,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.0364,
-              "y": 0.7556,
+              "x": 0.0227,
+              "y": 0.8,
               "uniqueID": "id-204",
               "name": "Photo 11 Loft Bed Entry End",
               "topLevel": false,
@@ -1346,6 +1363,414 @@
                 }
               ],
               "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.05,
+              "y": 0.1889,
+              "uniqueID": "id-29763",
+              "name": "Photo 12 Outside Entry Gable",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-29765",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-29767",
+                  "fileName": "references/photo-12-outside-entry-gable.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10,
+                  "referenceWidth": 1436.2
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-29769",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 92.23
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0.31
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": -97.37
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-29775",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -5586.8
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 2058.6
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 1155.7
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-29767",
+                  "ap2ID": "id-29769"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-29769",
+                  "ap2ID": "id-29775"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-29775",
+                  "ap2ID": "id-29765"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.05,
+              "y": 0.3556,
+              "uniqueID": "id-29782",
+              "name": "Photo 13 Outside Porch from Entry",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-29784",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-29786",
+                  "fileName": "references/photo-13-outside-porch-from-entry.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10,
+                  "referenceWidth": 1436.2
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-29788",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 93.58
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": -1.33
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": -76.49
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-29794",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -5595.8
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 2554.9
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 1157.2
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-29786",
+                  "ap2ID": "id-29788"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-29788",
+                  "ap2ID": "id-29794"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-29794",
+                  "ap2ID": "id-29784"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.0227,
+              "y": 0.4667,
+              "uniqueID": "id-29801",
+              "name": "Photo 14 Outside Window Bay End",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-29803",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-29805",
+                  "fileName": "references/photo-14-outside-window-bay-end.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10,
+                  "referenceWidth": 1436.2
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-29807",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 98.88
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": -2.65
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 125.66
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-29813",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 9579.7
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 6412.6
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 1073.3
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-29805",
+                  "ap2ID": "id-29807"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-29807",
+                  "ap2ID": "id-29813"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-29813",
+                  "ap2ID": "id-29803"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.0227,
+              "y": 0.6333,
+              "uniqueID": "id-29820",
+              "name": "Photo 15 Outside Porch Front",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-29822",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-29824",
+                  "fileName": "references/photo-15-outside-porch-front.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10,
+                  "referenceWidth": 1436.2
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-29826",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 100.3
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": -2.57
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": -135.38
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-29832",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -4891.8
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 8573.6
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 1272.1
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-29824",
+                  "ap2ID": "id-29826"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-29826",
+                  "ap2ID": "id-29832"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-29832",
+                  "ap2ID": "id-29822"
+                }
+              ],
+              "fileTypeVersion": 1
             }
           ],
           "allConnectors": [
@@ -1407,6 +1832,26 @@
             {
               "ap2Name": "Shape11",
               "ap1ID": "id-204",
+              "ap2ID": "id-14647"
+            },
+            {
+              "ap2Name": "Shape12",
+              "ap1ID": "id-29763",
+              "ap2ID": "id-14647"
+            },
+            {
+              "ap2Name": "Shape13",
+              "ap1ID": "id-29782",
+              "ap2ID": "id-14647"
+            },
+            {
+              "ap2Name": "Shape14",
+              "ap1ID": "id-29801",
+              "ap2ID": "id-14647"
+            },
+            {
+              "ap2Name": "Shape15",
+              "ap1ID": "id-29820",
               "ap2ID": "id-14647"
             }
           ],
@@ -66791,7 +67236,7 @@
                           "ioValues": [
                             {
                               "name": "diameter",
-                              "ioValue": 474
+                              "ioValue": 400
                             }
                           ]
                         },
@@ -66807,7 +67252,7 @@
                             },
                             {
                               "name": "height",
-                              "ioValue": 370
+                              "ioValue": 369
                             }
                           ]
                         },
@@ -66827,11 +67272,11 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -1772
+                              "ioValue": -1770
                             },
                             {
                               "name": "zDist",
-                              "ioValue": 102
+                              "ioValue": 100
                             }
                           ]
                         },
@@ -67163,7 +67608,7 @@
                             },
                             {
                               "name": "y length",
-                              "ioValue": 80
+                              "ioValue": 50
                             }
                           ]
                         },
@@ -67195,11 +67640,11 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": -675
+                              "ioValue": -668
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -2463
+                              "ioValue": -2355
                             },
                             {
                               "name": "zDist",
@@ -67313,7 +67758,7 @@
                             },
                             {
                               "name": "y length",
-                              "ioValue": 80
+                              "ioValue": 50
                             }
                           ]
                         },
@@ -67345,11 +67790,11 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": -373
+                              "ioValue": -380
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -2463
+                              "ioValue": -2355
                             },
                             {
                               "name": "zDist",
@@ -67463,7 +67908,7 @@
                             },
                             {
                               "name": "y length",
-                              "ioValue": 80
+                              "ioValue": 50
                             }
                           ]
                         },
@@ -67495,11 +67940,11 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": -675
+                              "ioValue": -668
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -1324
+                              "ioValue": -1241
                             },
                             {
                               "name": "zDist",
@@ -67613,7 +68058,7 @@
                             },
                             {
                               "name": "y length",
-                              "ioValue": 80
+                              "ioValue": 50
                             }
                           ]
                         },
@@ -67645,11 +68090,11 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": -373
+                              "ioValue": -380
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -1324
+                              "ioValue": -1241
                             },
                             {
                               "name": "zDist",
