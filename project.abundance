@@ -147,8 +147,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.11,
-          "y": 0.4,
+          "x": 0.3,
+          "y": 0.35,
           "uniqueID": "id-140",
           "name": "Photos",
           "topLevel": false,
@@ -167,12 +167,60 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.05,
+              "x": 0.0364,
               "y": 0.1333,
               "uniqueID": "id-144",
               "name": "Photo 1 Kitchen Ladder Dining",
               "topLevel": false,
               "allAtoms": [
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-14515",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 91.42
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": -0.83
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": -94.93
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-14521",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 1095.1
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1313
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 1647
+                    }
+                  ]
+                },
                 {
                   "atomType": "Output",
                   "x": 0.98,
@@ -196,26 +244,145 @@
                   "repoOwner": "BarbourSmith",
                   "repoName": "Ashford_Cabin",
                   "gitRef": "main",
-                  "SVGwidth": 10
+                  "SVGwidth": 10,
+                  "referenceWidth": 1431.6
                 }
               ],
               "allConnectors": [
                 {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14515",
+                  "ap2ID": "id-14521"
+                },
+                {
                   "ap2Name": "number or geometry",
-                  "ap1ID": "id-148",
+                  "ap1ID": "id-14521",
                   "ap2ID": "id-146"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-148",
+                  "ap2ID": "id-14515"
                 }
               ],
               "fileTypeVersion": 1
             },
             {
+              "atomType": "Assembly",
+              "x": 0.515,
+              "y": 0.5,
+              "uniqueID": "id-14647",
+              "ioValues": [
+                {
+                  "name": "makeDisjoint",
+                  "ioValue": false
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape4",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape5",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape6",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape7",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape8",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape9",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape10",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape11",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape12",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
               "atomType": "Molecule",
-              "x": 0.05,
-              "y": 0.3333,
+              "x": 0.0636,
+              "y": 0.3667,
               "uniqueID": "id-150",
               "name": "Photo 2 Loft Fridge Ladder",
               "topLevel": false,
               "allAtoms": [
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-14527",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 100.54
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0.18
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": -73.73
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-14533",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 1094.9
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1779.6
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 1840.1
+                    }
+                  ]
+                },
                 {
                   "atomType": "Output",
                   "x": 0.98,
@@ -239,26 +406,85 @@
                   "repoOwner": "BarbourSmith",
                   "repoName": "Ashford_Cabin",
                   "gitRef": "main",
-                  "SVGwidth": 10
+                  "SVGwidth": 10,
+                  "referenceWidth": 1467.4
                 }
               ],
               "allConnectors": [
                 {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14527",
+                  "ap2ID": "id-14533"
+                },
+                {
                   "ap2Name": "number or geometry",
-                  "ap1ID": "id-154",
+                  "ap1ID": "id-14533",
                   "ap2ID": "id-152"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-154",
+                  "ap2ID": "id-14527"
                 }
               ],
               "fileTypeVersion": 1
             },
             {
               "atomType": "Molecule",
-              "x": 0.05,
-              "y": 0.5333,
+              "x": 0.0364,
+              "y": 0.6,
               "uniqueID": "id-156",
               "name": "Photo 3 Entry and Living Corner",
               "topLevel": false,
               "allAtoms": [
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-14539",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 94.7
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0.35
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 57.56
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-14545",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 1265
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1578.9
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 1640.8
+                    }
+                  ]
+                },
                 {
                   "atomType": "Output",
                   "x": 0.98,
@@ -282,26 +508,85 @@
                   "repoOwner": "BarbourSmith",
                   "repoName": "Ashford_Cabin",
                   "gitRef": "main",
-                  "SVGwidth": 10
+                  "SVGwidth": 10,
+                  "referenceWidth": 1440.7
                 }
               ],
               "allConnectors": [
                 {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14539",
+                  "ap2ID": "id-14545"
+                },
+                {
                   "ap2Name": "number or geometry",
-                  "ap1ID": "id-160",
+                  "ap1ID": "id-14545",
                   "ap2ID": "id-158"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-160",
+                  "ap2ID": "id-14539"
                 }
               ],
               "fileTypeVersion": 1
             },
             {
               "atomType": "Molecule",
-              "x": 0.05,
-              "y": 0.7333,
+              "x": 0.0636,
+              "y": 0.8333,
               "uniqueID": "id-162",
               "name": "Photo 4 Ceiling Fan and Gable",
               "topLevel": false,
               "allAtoms": [
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-14551",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 120.06
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 1.46
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 60.81
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-14557",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 1320.9
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1364.9
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 2288.4
+                    }
+                  ]
+                },
                 {
                   "atomType": "Output",
                   "x": 0.98,
@@ -325,26 +610,85 @@
                   "repoOwner": "BarbourSmith",
                   "repoName": "Ashford_Cabin",
                   "gitRef": "main",
-                  "SVGwidth": 10
+                  "SVGwidth": 10,
+                  "referenceWidth": 1435.4
                 }
               ],
               "allConnectors": [
                 {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14551",
+                  "ap2ID": "id-14557"
+                },
+                {
                   "ap2Name": "number or geometry",
-                  "ap1ID": "id-166",
+                  "ap1ID": "id-14557",
                   "ap2ID": "id-164"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-166",
+                  "ap2ID": "id-14551"
                 }
               ],
               "fileTypeVersion": 1
             },
             {
               "atomType": "Molecule",
-              "x": 0.36,
-              "y": 0.1333,
+              "x": 0.0636,
+              "y": 0.2111,
               "uniqueID": "id-168",
               "name": "Photo 5 Entry Nook and Stovepipe",
               "topLevel": false,
               "allAtoms": [
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-14563",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 102.42
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0.12
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 91.54
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-14569",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 1101
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 900.4
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 1837.6
+                    }
+                  ]
+                },
                 {
                   "atomType": "Output",
                   "x": 0.98,
@@ -368,26 +712,85 @@
                   "repoOwner": "BarbourSmith",
                   "repoName": "Ashford_Cabin",
                   "gitRef": "main",
-                  "SVGwidth": 10
+                  "SVGwidth": 10,
+                  "referenceWidth": 1452.2
                 }
               ],
               "allConnectors": [
                 {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14563",
+                  "ap2ID": "id-14569"
+                },
+                {
                   "ap2Name": "number or geometry",
-                  "ap1ID": "id-172",
+                  "ap1ID": "id-14569",
                   "ap2ID": "id-170"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-172",
+                  "ap2ID": "id-14563"
                 }
               ],
               "fileTypeVersion": 1
             },
             {
               "atomType": "Molecule",
-              "x": 0.36,
-              "y": 0.3333,
+              "x": 0.0364,
+              "y": 0.4444,
               "uniqueID": "id-174",
               "name": "Photo 6 Bedroom Doorway",
               "topLevel": false,
               "allAtoms": [
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-14575",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 79.91
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": -0.75
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 136.95
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-14581",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 1598.3
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 13.5
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 1316
+                    }
+                  ]
+                },
                 {
                   "atomType": "Output",
                   "x": 0.98,
@@ -411,26 +814,85 @@
                   "repoOwner": "BarbourSmith",
                   "repoName": "Ashford_Cabin",
                   "gitRef": "main",
-                  "SVGwidth": 10
+                  "SVGwidth": 10,
+                  "referenceWidth": 1078.9
                 }
               ],
               "allConnectors": [
                 {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14575",
+                  "ap2ID": "id-14581"
+                },
+                {
                   "ap2Name": "number or geometry",
-                  "ap1ID": "id-178",
+                  "ap1ID": "id-14581",
                   "ap2ID": "id-176"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-178",
+                  "ap2ID": "id-14575"
                 }
               ],
               "fileTypeVersion": 1
             },
             {
               "atomType": "Molecule",
-              "x": 0.36,
-              "y": 0.5333,
+              "x": 0.0636,
+              "y": 0.6778,
               "uniqueID": "id-180",
               "name": "Photo 7 Bathroom Toilet",
               "topLevel": false,
               "allAtoms": [
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-14587",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 84.63
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": -0.43
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 163.56
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-14593",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 4116.9
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": -384
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 1363.5
+                    }
+                  ]
+                },
                 {
                   "atomType": "Output",
                   "x": 0.98,
@@ -454,26 +916,85 @@
                   "repoOwner": "BarbourSmith",
                   "repoName": "Ashford_Cabin",
                   "gitRef": "main",
-                  "SVGwidth": 10
+                  "SVGwidth": 10,
+                  "referenceWidth": 1439.9
                 }
               ],
               "allConnectors": [
                 {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14587",
+                  "ap2ID": "id-14593"
+                },
+                {
                   "ap2Name": "number or geometry",
-                  "ap1ID": "id-184",
+                  "ap1ID": "id-14593",
                   "ap2ID": "id-182"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-184",
+                  "ap2ID": "id-14587"
                 }
               ],
               "fileTypeVersion": 1
             },
             {
               "atomType": "Molecule",
-              "x": 0.36,
-              "y": 0.7333,
+              "x": 0.0364,
+              "y": 0.9111,
               "uniqueID": "id-186",
               "name": "Photo 8 Bathroom Tub",
               "topLevel": false,
               "allAtoms": [
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-14599",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 82.76
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": -3.89
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 130.81
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-14605",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 3843.7
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": -488.1
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 1422.4
+                    }
+                  ]
+                },
                 {
                   "atomType": "Output",
                   "x": 0.98,
@@ -497,26 +1018,85 @@
                   "repoOwner": "BarbourSmith",
                   "repoName": "Ashford_Cabin",
                   "gitRef": "main",
-                  "SVGwidth": 10
+                  "SVGwidth": 10,
+                  "referenceWidth": 1080.7
                 }
               ],
               "allConnectors": [
                 {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14599",
+                  "ap2ID": "id-14605"
+                },
+                {
                   "ap2Name": "number or geometry",
-                  "ap1ID": "id-190",
+                  "ap1ID": "id-14605",
                   "ap2ID": "id-188"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-190",
+                  "ap2ID": "id-14599"
                 }
               ],
               "fileTypeVersion": 1
             },
             {
               "atomType": "Molecule",
-              "x": 0.67,
-              "y": 0.1333,
+              "x": 0.0364,
+              "y": 0.2889,
               "uniqueID": "id-192",
               "name": "Photo 9 Loft and Ladder from Dining",
               "topLevel": false,
               "allAtoms": [
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-14611",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 102.07
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": -1.88
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 66.02
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-14617",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 3624
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1067
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 1860.7
+                    }
+                  ]
+                },
                 {
                   "atomType": "Output",
                   "x": 0.98,
@@ -540,26 +1120,85 @@
                   "repoOwner": "BarbourSmith",
                   "repoName": "Ashford_Cabin",
                   "gitRef": "main",
-                  "SVGwidth": 10
+                  "SVGwidth": 10,
+                  "referenceWidth": 1445.8
                 }
               ],
               "allConnectors": [
                 {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14611",
+                  "ap2ID": "id-14617"
+                },
+                {
                   "ap2Name": "number or geometry",
-                  "ap1ID": "id-196",
+                  "ap1ID": "id-14617",
                   "ap2ID": "id-194"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-196",
+                  "ap2ID": "id-14611"
                 }
               ],
               "fileTypeVersion": 1
             },
             {
               "atomType": "Molecule",
-              "x": 0.67,
-              "y": 0.3333,
+              "x": 0.0636,
+              "y": 0.5222,
               "uniqueID": "id-198",
               "name": "Photo 10 Loft Bed Window Bay End",
               "topLevel": false,
               "allAtoms": [
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-14623",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 96.13
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": -0.83
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": -56.51
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-14629",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 3076.6
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 2402.8
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 2898.7
+                    }
+                  ]
+                },
                 {
                   "atomType": "Output",
                   "x": 0.98,
@@ -583,26 +1222,85 @@
                   "repoOwner": "BarbourSmith",
                   "repoName": "Ashford_Cabin",
                   "gitRef": "main",
-                  "SVGwidth": 10
+                  "SVGwidth": 10,
+                  "referenceWidth": 1438.8
                 }
               ],
               "allConnectors": [
                 {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14623",
+                  "ap2ID": "id-14629"
+                },
+                {
                   "ap2Name": "number or geometry",
-                  "ap1ID": "id-202",
+                  "ap1ID": "id-14629",
                   "ap2ID": "id-200"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-202",
+                  "ap2ID": "id-14623"
                 }
               ],
               "fileTypeVersion": 1
             },
             {
               "atomType": "Molecule",
-              "x": 0.67,
-              "y": 0.5333,
+              "x": 0.0364,
+              "y": 0.7556,
               "uniqueID": "id-204",
               "name": "Photo 11 Loft Bed Entry End",
               "topLevel": false,
               "allAtoms": [
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-14635",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 103.51
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": -0.48
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 57.33
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-14641",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 1338.6
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 2469.3
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 3025.5
+                    }
+                  ]
+                },
                 {
                   "atomType": "Output",
                   "x": 0.98,
@@ -626,24 +1324,136 @@
                   "repoOwner": "BarbourSmith",
                   "repoName": "Ashford_Cabin",
                   "gitRef": "main",
-                  "SVGwidth": 10
+                  "SVGwidth": 10,
+                  "referenceWidth": 1439
                 }
               ],
               "allConnectors": [
                 {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14635",
+                  "ap2ID": "id-14641"
+                },
+                {
                   "ap2Name": "number or geometry",
-                  "ap1ID": "id-208",
+                  "ap1ID": "id-14641",
                   "ap2ID": "id-206"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-208",
+                  "ap2ID": "id-14635"
                 }
               ],
               "fileTypeVersion": 1
             }
           ],
-          "allConnectors": [],
+          "allConnectors": [
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-144",
+              "ap2ID": "id-14647"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-14647",
+              "ap2ID": "id-142"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-150",
+              "ap2ID": "id-14647"
+            },
+            {
+              "ap2Name": "Shape3",
+              "ap1ID": "id-156",
+              "ap2ID": "id-14647"
+            },
+            {
+              "ap2Name": "Shape4",
+              "ap1ID": "id-162",
+              "ap2ID": "id-14647"
+            },
+            {
+              "ap2Name": "Shape5",
+              "ap1ID": "id-168",
+              "ap2ID": "id-14647"
+            },
+            {
+              "ap2Name": "Shape6",
+              "ap1ID": "id-174",
+              "ap2ID": "id-14647"
+            },
+            {
+              "ap2Name": "Shape7",
+              "ap1ID": "id-180",
+              "ap2ID": "id-14647"
+            },
+            {
+              "ap2Name": "Shape8",
+              "ap1ID": "id-186",
+              "ap2ID": "id-14647"
+            },
+            {
+              "ap2Name": "Shape9",
+              "ap1ID": "id-192",
+              "ap2ID": "id-14647"
+            },
+            {
+              "ap2Name": "Shape10",
+              "ap1ID": "id-198",
+              "ap2ID": "id-14647"
+            },
+            {
+              "ap2Name": "Shape11",
+              "ap1ID": "id-204",
+              "ap2ID": "id-14647"
+            }
+          ],
           "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.42,
+          "y": 0.35,
+          "uniqueID": "id-14662",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": false
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
         }
       ],
-      "allConnectors": [],
+      "allConnectors": [
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-122",
+          "ap2ID": "id-14662"
+        },
+        {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-140",
+          "ap2ID": "id-14662"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-14662",
+          "ap2ID": "id-120"
+        }
+      ],
       "fileTypeVersion": 1
     },
     {
