@@ -4053,7 +4053,7 @@
                     },
                     {
                       "name": "Y_Length",
-                      "ioValue": 62
+                      "ioValue": 49
                     },
                     {
                       "name": "Radius",
@@ -4110,7 +4110,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 62
+                          "ioValue": 49
                         },
                         {
                           "name": "cornerRadius",
@@ -4167,7 +4167,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 2085
+                      "ioValue": 2062
                     }
                   ]
                 },
@@ -4187,7 +4187,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 1541
+                      "ioValue": 1539.5
                     },
                     {
                       "name": "zDist",
@@ -4216,7 +4216,7 @@
                     },
                     {
                       "name": "distY",
-                      "ioValue": 57
+                      "ioValue": 49
                     },
                     {
                       "name": "distZ",
@@ -4381,7 +4381,7 @@
                         },
                         {
                           "name": "distY",
-                          "ioValue": 57
+                          "ioValue": 49
                         },
                         {
                           "name": "distZ",
@@ -4814,7 +4814,7 @@
                   "ioValues": [
                     {
                       "name": "OD",
-                      "ioValue": 280
+                      "ioValue": 274
                     },
                     {
                       "name": "ID",
@@ -4861,7 +4861,7 @@
                       "ioValues": [
                         {
                           "name": "diameter",
-                          "ioValue": 280
+                          "ioValue": 274
                         }
                       ]
                     },
@@ -4986,7 +4986,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -155
+                      "ioValue": -145
                     },
                     {
                       "name": "yDist",
@@ -5128,7 +5128,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -155
+                      "ioValue": -145
                     },
                     {
                       "name": "yDist",
@@ -5272,7 +5272,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -35
+                      "ioValue": -25
                     },
                     {
                       "name": "yDist",
@@ -5322,7 +5322,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -275
+                      "ioValue": -265
                     },
                     {
                       "name": "yDist",
@@ -5532,7 +5532,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -216
+                  "ioValue": -199
                 },
                 {
                   "name": "yDist",
@@ -5588,7 +5588,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -216
+                  "ioValue": -199
                 },
                 {
                   "name": "yDist",
@@ -5883,8 +5883,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.2224,
-          "y": 0.6111,
+          "x": 0.2496,
+          "y": 0.3971,
           "uniqueID": "id-1419",
           "name": "Entry Left Post",
           "topLevel": false,
@@ -5979,8 +5979,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.2224,
-          "y": 0.8111,
+          "x": 0.2496,
+          "y": 0.8309,
           "uniqueID": "id-1437",
           "name": "Entry Right Post",
           "topLevel": false,
@@ -6268,7 +6268,7 @@
         {
           "atomType": "Molecule",
           "x": 0.2496,
-          "y": 0.7111,
+          "y": 0.5729,
           "uniqueID": "id-1491",
           "name": "Tie Beam Cap",
           "topLevel": false,
@@ -6363,8 +6363,104 @@
         },
         {
           "atomType": "Molecule",
+          "x": 0.2224,
+          "y": 0.485,
+          "uniqueID": "id-14939",
+          "name": "Beam Lining",
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-14941",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Rectangle",
+              "x": 0.05,
+              "y": 0.5,
+              "uniqueID": "id-14943",
+              "ioValues": [
+                {
+                  "name": "x length",
+                  "ioValue": 152
+                },
+                {
+                  "name": "y length",
+                  "ioValue": 2191
+                }
+              ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.36,
+              "y": 0.5,
+              "uniqueID": "id-14947",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 18
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.67,
+              "y": 0.5,
+              "uniqueID": "id-14951",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": -64
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 1150.5
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 2082
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-14943",
+              "ap2ID": "id-14947"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-14947",
+              "ap2ID": "id-14951"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-14951",
+              "ap2ID": "id-14941"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
           "x": 0.2496,
-          "y": 0.3111,
+          "y": 0.2213,
           "uniqueID": "id-1509",
           "name": "Bay Header Trim",
           "topLevel": false,
@@ -6393,7 +6489,7 @@
                 },
                 {
                   "name": "y length",
-                  "ioValue": 2505
+                  "ioValue": 2129
                 }
               ]
             },
@@ -6429,7 +6525,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 1307.5
+                  "ioValue": 1119.5
                 },
                 {
                   "name": "zDist",
@@ -6460,7 +6556,7 @@
         {
           "atomType": "Molecule",
           "x": 0.2224,
-          "y": 0.4111,
+          "y": 0.3092,
           "uniqueID": "id-1527",
           "name": "Bay Post Board",
           "topLevel": false,
@@ -6680,8 +6776,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.2496,
-          "y": 0.5111,
+          "x": 0.2224,
+          "y": 0.7507,
           "uniqueID": "id-1569",
           "ioValues": [
             {
@@ -6704,7 +6800,7 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.2496,
+          "x": 0.2224,
           "y": 0.9111,
           "uniqueID": "id-1575",
           "name": "Long Wall Ceiling Strip",
@@ -6794,7 +6890,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 26.84
+                  "ioValue": 26.85
                 },
                 {
                   "name": "zDist",
@@ -6830,7 +6926,7 @@
         {
           "atomType": "Assembly",
           "x": 0.2224,
-          "y": 0.2111,
+          "y": 0.1333,
           "uniqueID": "id-1593",
           "ioValues": [
             {
@@ -6914,6 +7010,10 @@
             {
               "name": "Shape9",
               "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape10",
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
         },
@@ -6985,6 +7085,11 @@
         {
           "ap2Name": "Shape3",
           "ap1ID": "id-1491",
+          "ap2ID": "id-1603"
+        },
+        {
+          "ap2Name": "Shape9",
+          "ap1ID": "id-14939",
           "ap2ID": "id-1603"
         },
         {
@@ -7451,7 +7556,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 542
+              "ioValue": 536
             },
             {
               "name": "yDist",
@@ -7530,7 +7635,7 @@
               "ioValues": [
                 {
                   "name": "X_Length",
-                  "ioValue": 504
+                  "ioValue": 498
                 },
                 {
                   "name": "Y_Length",
@@ -7587,7 +7692,7 @@
                   "ioValues": [
                     {
                       "name": "width",
-                      "ioValue": 504
+                      "ioValue": 498
                     },
                     {
                       "name": "height",
@@ -7664,7 +7769,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 2140
+                  "ioValue": 2137
                 },
                 {
                   "name": "yDist",
@@ -8179,7 +8284,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 4600
+                      "ioValue": 4590
                     },
                     {
                       "name": "y length",
@@ -8215,7 +8320,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 2320
+                      "ioValue": 2315
                     },
                     {
                       "name": "yDist",
@@ -12388,7 +12493,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 2424
+                      "ioValue": 2412
                     },
                     {
                       "name": "y length",
@@ -12424,7 +12529,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 1212
+                      "ioValue": 1218
                     },
                     {
                       "name": "yDist",
@@ -12796,7 +12901,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 2424
+                      "ioValue": 2412
                     },
                     {
                       "name": "y length",
@@ -12832,7 +12937,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 1212
+                      "ioValue": 1218
                     },
                     {
                       "name": "yDist",
@@ -13796,7 +13901,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 140
+                      "ioValue": 137
                     },
                     {
                       "name": "y length",
@@ -13900,7 +14005,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 957.5
+                  "ioValue": 956
                 },
                 {
                   "name": "yDist",
@@ -19142,7 +19247,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 825
+                          "ioValue": 853
                         },
                         {
                           "name": "y length",
@@ -19178,7 +19283,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": -767.5
+                          "ioValue": -743.5
                         },
                         {
                           "name": "yDist",
@@ -26489,7 +26594,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 187
+                      "ioValue": 157
                     },
                     {
                       "name": "y length",
@@ -26509,7 +26614,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -207
+                      "ioValue": -170
                     },
                     {
                       "name": "yDist",
@@ -26538,7 +26643,7 @@
                     },
                     {
                       "name": "distX",
-                      "ioValue": 207
+                      "ioValue": 177
                     },
                     {
                       "name": "distY",
@@ -26702,7 +26807,7 @@
                         },
                         {
                           "name": "distX",
-                          "ioValue": 207
+                          "ioValue": 177
                         },
                         {
                           "name": "distY",
@@ -26971,7 +27076,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 815
+                      "ioValue": 843
                     },
                     {
                       "name": "y length",
@@ -26991,7 +27096,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0
+                      "ioValue": -8.5
                     },
                     {
                       "name": "yDist",
@@ -27027,11 +27132,11 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 650
+                      "ioValue": 638
                     },
                     {
                       "name": "y length",
-                      "ioValue": 430
+                      "ioValue": 420
                     }
                   ]
                 },
@@ -27047,11 +27152,11 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0
+                      "ioValue": 7
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 1685
+                      "ioValue": 1687
                     },
                     {
                       "name": "zDist",
@@ -27518,7 +27623,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -767.5
+                  "ioValue": -735
                 },
                 {
                   "name": "yDist",
@@ -28028,7 +28133,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 700
+                  "ioValue": 650
                 },
                 {
                   "name": "y length",
@@ -28238,7 +28343,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 1932
+              "ioValue": 1929.5
             },
             {
               "name": "yDist",
@@ -28461,7 +28566,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -405
+                      "ioValue": -371
                     },
                     {
                       "name": "yDist",
@@ -28574,7 +28679,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -405
+                  "ioValue": -371
                 },
                 {
                   "name": "yDist",
@@ -28650,7 +28755,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -405
+                  "ioValue": -371
                 },
                 {
                   "name": "yDist",
@@ -28769,6 +28874,122 @@
           "topLevel": false,
           "allAtoms": [
             {
+              "atomType": "Molecule",
+              "x": 0.515,
+              "y": 0.5,
+              "uniqueID": "id-14958",
+              "name": "Post Face Board",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-14960",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-14962",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 130
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 20
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.2825,
+                  "y": 0.5,
+                  "uniqueID": "id-14966",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 2082
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.515,
+                  "y": 0.5,
+                  "uniqueID": "id-14970",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -53
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 2236
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Color",
+                  "x": 0.7475,
+                  "y": 0.5,
+                  "uniqueID": "id-14976",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "selectedColor": "Custom",
+                  "customColor": "#6f5e4c"
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14962",
+                  "ap2ID": "id-14966"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14966",
+                  "ap2ID": "id-14970"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14970",
+                  "ap2ID": "id-14976"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-14976",
+                  "ap2ID": "id-14960"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
               "atomType": "Output",
               "x": 0.98,
               "y": 0.5,
@@ -28808,7 +29029,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 1080
+                      "ioValue": 1095
                     },
                     {
                       "name": "y length",
@@ -28844,7 +29065,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -695
+                      "ioValue": -687.5
                     },
                     {
                       "name": "yDist",
@@ -28904,7 +29125,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 50
+                      "ioValue": 54
                     },
                     {
                       "name": "y length",
@@ -28940,7 +29161,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -180
+                      "ioValue": -163
                     },
                     {
                       "name": "yDist",
@@ -28975,7 +29196,7 @@
             {
               "atomType": "Assembly",
               "x": 0.2825,
-              "y": 0.4,
+              "y": 0.3,
               "uniqueID": "id-3867",
               "ioValues": [
                 {
@@ -28999,7 +29220,7 @@
             {
               "atomType": "Color",
               "x": 0.515,
-              "y": 0.4,
+              "y": 0.3,
               "uniqueID": "id-3873",
               "ioValues": [
                 {
@@ -29038,7 +29259,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 150
+                      "ioValue": 129
                     },
                     {
                       "name": "y length",
@@ -29074,7 +29295,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -280
+                      "ioValue": -254.5
                     },
                     {
                       "name": "yDist",
@@ -29134,7 +29355,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 55
+                      "ioValue": 67
                     },
                     {
                       "name": "y length",
@@ -29170,7 +29391,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -1207.5
+                      "ioValue": -1201.5
                     },
                     {
                       "name": "yDist",
@@ -29205,7 +29426,7 @@
             {
               "atomType": "Assembly",
               "x": 0.2825,
-              "y": 0.6,
+              "y": 0.7,
               "uniqueID": "id-3912",
               "ioValues": [
                 {
@@ -29229,7 +29450,7 @@
             {
               "atomType": "Color",
               "x": 0.515,
-              "y": 0.6,
+              "y": 0.7,
               "uniqueID": "id-3918",
               "ioValues": [
                 {
@@ -29261,11 +29482,20 @@
                 {
                   "name": "Shape3",
                   "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape4",
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
             }
           ],
           "allConnectors": [
+            {
+              "ap2Name": "Shape3",
+              "ap1ID": "id-14958",
+              "ap2ID": "id-3921"
+            },
             {
               "ap2Name": "Shape 1",
               "ap1ID": "id-3831",
@@ -43210,7 +43440,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 3345
+                      "ioValue": 3337
                     },
                     {
                       "name": "zDist",
@@ -43713,7 +43943,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 3345
+                      "ioValue": 3337
                     },
                     {
                       "name": "zDist",
@@ -45857,7 +46087,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 450
+                      "ioValue": 460
                     }
                   ]
                 },
@@ -51981,7 +52211,7 @@
                     },
                     {
                       "name": "y length",
-                      "ioValue": 2539
+                      "ioValue": 2505
                     }
                   ]
                 },
@@ -52017,7 +52247,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 1317.5
+                      "ioValue": 1307.5
                     },
                     {
                       "name": "zDist",
@@ -62477,7 +62707,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 686
+                      "ioValue": 684
                     }
                   ]
                 },
@@ -62517,7 +62747,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 2368
+                      "ioValue": 2370
                     },
                     {
                       "name": "yDist",
@@ -64695,7 +64925,7 @@
                         },
                         {
                           "name": "BoardThickness",
-                          "ioValue": 3
+                          "ioValue": 1
                         }
                       ],
                       "topLevel": false,
@@ -64751,7 +64981,7 @@
                             },
                             {
                               "name": "height",
-                              "ioValue": 3
+                              "ioValue": 1
                             }
                           ]
                         },
@@ -64821,7 +65051,7 @@
                             },
                             {
                               "name": "zDist",
-                              "ioValue": 3
+                              "ioValue": 1
                             }
                           ]
                         },
@@ -64964,7 +65194,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 2368
+                          "ioValue": 2370
                         },
                         {
                           "name": "yDist",
