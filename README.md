@@ -7,6 +7,8 @@
 ## Inputs
 
 - **WallThickness** (number)
+- **RoofThickness** (number)
+- **FloorThickness** (number)
 
 
 
