@@ -16,77 +16,14 @@
     {
       "name": "FloorThickness",
       "ioValue": 150
+    },
+    {
+      "name": "RoofLift",
+      "ioValue": 10
     }
   ],
   "topLevel": true,
   "allAtoms": [
-    {
-      "atomType": "Molecule",
-      "x": 0.4,
-      "y": 0.5,
-      "uniqueID": "id-106",
-      "name": "Test Box",
-      "topLevel": false,
-      "allAtoms": [
-        {
-          "atomType": "Output",
-          "x": 0.98,
-          "y": 0.5,
-          "uniqueID": "id-108",
-          "ioValues": [
-            {
-              "name": "number or geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
-        },
-        {
-          "atomType": "Rectangle",
-          "x": 0.25,
-          "y": 0.5,
-          "uniqueID": "id-110",
-          "ioValues": [
-            {
-              "name": "x length",
-              "ioValue": 1000
-            },
-            {
-              "name": "y length",
-              "ioValue": 1000
-            }
-          ]
-        },
-        {
-          "atomType": "Extrude",
-          "x": 0.5,
-          "y": 0.5,
-          "uniqueID": "id-114",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "height",
-              "ioValue": 1000
-            }
-          ]
-        }
-      ],
-      "allConnectors": [
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-110",
-          "ap2ID": "id-114"
-        },
-        {
-          "ap2Name": "number or geometry",
-          "ap1ID": "id-114",
-          "ap2ID": "id-108"
-        }
-      ],
-      "fileTypeVersion": 1
-    },
     {
       "atomType": "Molecule",
       "x": 0.4,
@@ -712,7 +649,7 @@
     {
       "atomType": "Molecule",
       "x": 0.48,
-      "y": 0.2167,
+      "y": 0.5833,
       "uniqueID": "id-12541",
       "name": "Entry Nook",
       "topLevel": false,
@@ -6268,6 +6205,66 @@
         }
       ],
       "fileTypeVersion": 1
+    },
+    {
+      "atomType": "Input",
+      "x": 0.0187,
+      "y": 0.3182,
+      "uniqueID": "id-14500",
+      "name": "RoofLift",
+      "type": "number",
+      "options": []
+    },
+    {
+      "atomType": "Move",
+      "x": 0.42,
+      "y": 0.2028,
+      "uniqueID": "id-14503",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "xDist",
+          "ioValue": 0,
+          "currentEquation": "0"
+        },
+        {
+          "name": "yDist",
+          "ioValue": 0,
+          "currentEquation": "0"
+        },
+        {
+          "name": "zDist",
+          "ioValue": 0,
+          "currentEquation": "0"
+        }
+      ]
+    },
+    {
+      "atomType": "Assembly",
+      "x": 0.72,
+      "y": 0.45,
+      "uniqueID": "id-14509",
+      "ioValues": [
+        {
+          "name": "makeDisjoint",
+          "ioValue": false
+        },
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
     },
     {
       "atomType": "Molecule",
@@ -72348,11 +72345,6 @@
   ],
   "allConnectors": [
     {
-      "ap2Name": "number or geometry",
-      "ap1ID": "id-106",
-      "ap2ID": "id-2"
-    },
-    {
       "ap2Name": "Shape15",
       "ap1ID": "id-12541",
       "ap2ID": "id-2416"
@@ -72361,6 +72353,16 @@
       "ap2Name": "Shape2",
       "ap1ID": "id-1397",
       "ap2ID": "id-2416"
+    },
+    {
+      "ap2Name": "Shape2",
+      "ap1ID": "id-14503",
+      "ap2ID": "id-14509"
+    },
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-14509",
+      "ap2ID": "id-2"
     },
     {
       "ap2Name": "Shape4",
@@ -72376,6 +72378,11 @@
       "ap2Name": "Shape 1",
       "ap1ID": "id-216",
       "ap2ID": "id-2416"
+    },
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-2416",
+      "ap2ID": "id-14509"
     },
     {
       "ap2Name": "Shape5",
@@ -72426,6 +72433,11 @@
       "ap2Name": "Shape14",
       "ap1ID": "id-8623",
       "ap2ID": "id-2416"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-943",
+      "ap2ID": "id-14503"
     }
   ],
   "unitsKey": "MM",

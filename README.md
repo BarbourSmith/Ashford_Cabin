@@ -9,6 +9,7 @@
 - **WallThickness** (number)
 - **RoofThickness** (number)
 - **FloorThickness** (number)
+- **RoofLift** (number)
 
 
 
