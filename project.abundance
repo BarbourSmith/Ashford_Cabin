@@ -125,6 +125,567 @@
               "repoName": "Ashford_Cabin",
               "gitRef": "main",
               "SVGwidth": 10
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.27,
+              "y": 0.5,
+              "uniqueID": "id-128",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 0
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 0
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": -46.92
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.39,
+              "y": 0.5,
+              "uniqueID": "id-134",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 2255
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 705
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 1757
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-126",
+              "ap2ID": "id-128"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-128",
+              "ap2ID": "id-134"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-134",
+              "ap2ID": "id-124"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.11,
+          "y": 0.4,
+          "uniqueID": "id-140",
+          "name": "Photos",
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-142",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.05,
+              "y": 0.1333,
+              "uniqueID": "id-144",
+              "name": "Photo 1 Kitchen Ladder Dining",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-146",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-148",
+                  "fileName": "references/photo-1-kitchen-ladder-dining.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-148",
+                  "ap2ID": "id-146"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.05,
+              "y": 0.3333,
+              "uniqueID": "id-150",
+              "name": "Photo 2 Loft Fridge Ladder",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-152",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-154",
+                  "fileName": "references/photo-2-loft-fridge-ladder.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-154",
+                  "ap2ID": "id-152"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.05,
+              "y": 0.5333,
+              "uniqueID": "id-156",
+              "name": "Photo 3 Entry and Living Corner",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-158",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-160",
+                  "fileName": "references/photo-3-entry-and-living-corner.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-160",
+                  "ap2ID": "id-158"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.05,
+              "y": 0.7333,
+              "uniqueID": "id-162",
+              "name": "Photo 4 Ceiling Fan and Gable",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-164",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-166",
+                  "fileName": "references/photo-4-ceiling-fan-and-gable.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-166",
+                  "ap2ID": "id-164"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.36,
+              "y": 0.1333,
+              "uniqueID": "id-168",
+              "name": "Photo 5 Entry Nook and Stovepipe",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-170",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-172",
+                  "fileName": "references/photo-5-entry-nook-and-stovepipe.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-172",
+                  "ap2ID": "id-170"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.36,
+              "y": 0.3333,
+              "uniqueID": "id-174",
+              "name": "Photo 6 Bedroom Doorway",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-176",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-178",
+                  "fileName": "references/photo-6-bedroom-doorway.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-178",
+                  "ap2ID": "id-176"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.36,
+              "y": 0.5333,
+              "uniqueID": "id-180",
+              "name": "Photo 7 Bathroom Toilet",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-182",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-184",
+                  "fileName": "references/photo-7-bathroom-toilet.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-184",
+                  "ap2ID": "id-182"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.36,
+              "y": 0.7333,
+              "uniqueID": "id-186",
+              "name": "Photo 8 Bathroom Tub",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-188",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-190",
+                  "fileName": "references/photo-8-bathroom-tub.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-190",
+                  "ap2ID": "id-188"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.67,
+              "y": 0.1333,
+              "uniqueID": "id-192",
+              "name": "Photo 9 Loft and Ladder from Dining",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-194",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-196",
+                  "fileName": "references/photo-9-loft-and-ladder-from-dining.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-196",
+                  "ap2ID": "id-194"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.67,
+              "y": 0.3333,
+              "uniqueID": "id-198",
+              "name": "Photo 10 Loft Bed Window Bay End",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-200",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-202",
+                  "fileName": "references/photo-10-loft-bed-window-bay-end.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-202",
+                  "ap2ID": "id-200"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.67,
+              "y": 0.5333,
+              "uniqueID": "id-204",
+              "name": "Photo 11 Loft Bed Entry End",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-206",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Import",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-208",
+                  "fileName": "references/photo-11-loft-bed-entry-end.jpg",
+                  "name": "Import",
+                  "type": "JPG",
+                  "repoOwner": "BarbourSmith",
+                  "repoName": "Ashford_Cabin",
+                  "gitRef": "main",
+                  "SVGwidth": 10
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-208",
+                  "ap2ID": "id-206"
+                }
+              ],
+              "fileTypeVersion": 1
             }
           ],
           "allConnectors": [],
