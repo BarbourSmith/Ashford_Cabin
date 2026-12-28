@@ -60775,7 +60775,7 @@
                 {
                   "atomType": "Circle",
                   "x": 0.05,
-                  "y": 0.4,
+                  "y": 0.3,
                   "uniqueID": "id-11067",
                   "ioValues": [
                     {
@@ -60787,7 +60787,7 @@
                 {
                   "atomType": "Extrude",
                   "x": 0.205,
-                  "y": 0.3,
+                  "y": 0.5,
                   "uniqueID": "id-11070",
                   "ioValues": [
                     {
@@ -60796,14 +60796,14 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 772
+                      "ioValue": 780
                     }
                   ]
                 },
                 {
                   "atomType": "Rotate",
                   "x": 0.36,
-                  "y": 0.3,
+                  "y": 0.5,
                   "uniqueID": "id-11074",
                   "ioValues": [
                     {
@@ -60827,7 +60827,7 @@
                 {
                   "atomType": "Move",
                   "x": 0.515,
-                  "y": 0.3,
+                  "y": 0.5,
                   "uniqueID": "id-11080",
                   "ioValues": [
                     {
@@ -60851,7 +60851,7 @@
                 {
                   "atomType": "Extrude",
                   "x": 0.205,
-                  "y": 0.5,
+                  "y": 0.3,
                   "uniqueID": "id-11086",
                   "ioValues": [
                     {
@@ -60867,7 +60867,7 @@
                 {
                   "atomType": "Rotate",
                   "x": 0.36,
-                  "y": 0.5,
+                  "y": 0.3,
                   "uniqueID": "id-11090",
                   "ioValues": [
                     {
@@ -60891,7 +60891,7 @@
                 {
                   "atomType": "Move",
                   "x": 0.515,
-                  "y": 0.5,
+                  "y": 0.3,
                   "uniqueID": "id-11096",
                   "ioValues": [
                     {
@@ -61130,14 +61130,21 @@
                   ],
                   "selectedColor": "Custom",
                   "customColor": "#8b7a68"
+                },
+                {
+                  "atomType": "Circle",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-14980",
+                  "ioValues": [
+                    {
+                      "name": "diameter",
+                      "ioValue": 42
+                    }
+                  ]
                 }
               ],
               "allConnectors": [
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-11067",
-                  "ap2ID": "id-11070"
-                },
                 {
                   "ap2Name": "geometry",
                   "ap1ID": "id-11067",
@@ -61187,6 +61194,11 @@
                   "ap2Name": "number or geometry",
                   "ap1ID": "id-11144",
                   "ap2ID": "id-11065"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14980",
+                  "ap2ID": "id-11070"
                 }
               ],
               "fileTypeVersion": 1
