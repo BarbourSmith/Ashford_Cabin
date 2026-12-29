@@ -89467,15 +89467,15 @@
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.8175,
-      "y": 0.7405,
+      "x": 0.8221,
+      "y": 0.7373,
       "uniqueID": "id-29855",
       "name": "Cross-Section",
       "ioValues": [
         {
           "name": "Offset",
-          "ioValue": 6000,
-          "currentEquation": "6000"
+          "ioValue": 1500,
+          "currentEquation": "1500"
         },
         {
           "name": "Angle X",
@@ -89602,7 +89602,7 @@
             },
             {
               "name": "zDist",
-              "ioValue": 6000
+              "ioValue": 1500
             }
           ]
         },
