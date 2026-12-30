@@ -6,10 +6,10 @@
 
 ## Inputs
 
+- **RoofLift** (number)
 - **WallThickness** (number)
 - **RoofThickness** (number)
 - **FloorThickness** (number)
-- **RoofLift** (number)
 
 
 
